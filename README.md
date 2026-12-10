@@ -32,6 +32,25 @@ Es una aplicación de consola en Java que administra una biblioteca de **archivo
 
 > **Windows:** si las tildes y la ñ salen mal en la consola, ejecute primero `chcp 65001`.
 
+### Cómo probar la aplicación con NetBeans (Windows)
+
+1. Abra el proyecto en NetBeans (**File > Open Project** y elija la carpeta `BibliotecaMusicalSkipList`).
+2. Haga clic derecho sobre el proyecto y elija **Clean and Build** (en español, *Limpiar y construir*). Esto compila, corre las pruebas y genera `target\biblioteca-musical.jar`.
+3. Abra una terminal de PowerShell **en la carpeta del proyecto** (en el Explorador de archivos, entre a la carpeta, escriba `powershell` en la barra de direcciones y presione Enter).
+4. Ejecute la aplicación con este comando:
+
+```powershell
+& "C:\Program Files\Apache NetBeans\jdk\bin\java.exe" -jar target\biblioteca-musical.jar
+```
+
+5. La aplicación pregunta si se quiere importar la carpeta `musica-demo`. Responda `s` y use el menú escribiendo el número de cada opción.
+
+Notas:
+
+- Hay que ejecutarlo **desde la carpeta del proyecto**. Así la aplicación encuentra `musica-demo/`.
+- La ruta del comando es la de NetBeans en su instalación por defecto. Si el JDK está en el PATH, también sirve `java -jar target\biblioteca-musical.jar`.
+- Si las tildes y la ñ se ven mal en la terminal, ejecute `chcp 65001` una vez, antes del comando anterior. Si se ven bien, no es necesario.
+
 Si se ejecuta desde la carpeta del proyecto, al iniciar la aplicación pregunta si se quiere importar **`musica-demo/`**. Esa carpeta tiene 14 archivos de audio reales (11 MP3, 2 WAV y 1 FLAC) con etiquetas de obras de dominio público. El audio son tonos generados, y uno de los MP3 no trae etiquetas, para mostrar cómo se completan los datos desde el nombre del archivo. Para la demostración también se puede importar cualquier carpeta de música propia con la opción 1.
 
 ---
